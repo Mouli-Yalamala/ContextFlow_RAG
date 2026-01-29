@@ -1,0 +1,13 @@
+Babel==2.12.1
+beautifulsoup4==4.13.5
+deep_translator==1.11.4
+faiss_cpu==1.11.0.post1
+groq==0.31.1
+numpy==1.25.2
+pylatexenc==2.10
+python-dotenv==1.1.1
+Requests==2.32.5
+sentence_transformers==5.0.0
+wiki_data_dump==0.1.1
+uvicorn 
+fastapi
